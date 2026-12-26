@@ -6,6 +6,8 @@ Automated Continuous Integration (CI) pipeline for a Python Flask application us
 
 ---
 
+Linkedin Post: https://lnkd.in/p/dMySHPzU
+
 ## Project Overview
 
 This repository demonstrates an end-to-end Declarative Jenkins CI pipeline hosted on an AWS EC2 Ubuntu instance. Whenever code is pushed or committed to GitHub, a webhook automatically notifies Jenkins to check out the latest code, set up a Python virtual environment, install dependencies, run automated `pytest` tests with JUnit XML reporting, and clean up the workspace.
