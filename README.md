@@ -1,3 +1,3 @@
 # class8-jenkins-pipeline
 
-in progress
+Testing webhook auto-trigger
